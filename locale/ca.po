@@ -85,3 +85,15 @@ msgstr "el"
 msgctxt "help:party.identifier,aeat_valid:"
 msgid "The tax identifier and name have been validated by AEAT."
 msgstr "L’identificador fiscal i el nom han estat validats per l’AEAT."
+
+msgctxt "model:party.configuration.aeat_certificate,string:"
+msgid "Party Configuration Aeat Certificate"
+msgstr "Certificat de l'AEAT de la configuració de tercers"
+
+msgctxt "model:party.validate_nif_name.start,string:"
+msgid "Party Validate Nif Name Start"
+msgstr "Inici de la validació del nom i l’identificador fiscal"
+
+msgctxt "model:party.validate_nif_name.start.party,string:"
+msgid "Party Validate Nif Name Start Party"
+msgstr "Inici de la validació del nom i l’identificador fiscal del tercer"
